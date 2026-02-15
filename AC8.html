@@ -1,0 +1,24 @@
+<html>
+<head></head>
+<body>
+<input id="text" placeholder="Nou element">
+<button onclick="afegir()">Afegir</button>
+<ul id="llista"></ul>
+<script>
+// Busca l'input i la llista al DOM
+let input = document.getElementById("text");
+let llista = document.getElementById("llista");
+function afegir()
+{
+// Crea un element <li> amb document.createElement("li")
+let li = document.createElement("li");
+// Posa el text del <li> amb el valor de l'input
+li.textContent = input.value;
+// Afegeix el <li> a la llista amb appendChild
+llista.appendChild(li);
+// buida l'input després d'afegir
+input.value = "";
+}
+</script>
+</body>
+</html>

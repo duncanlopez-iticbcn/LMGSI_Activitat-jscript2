@@ -1,0 +1,21 @@
+<html>
+<head></head>
+<body>
+<p id="missatge">Missatge secret</p>
+<button onclick="toggle()">Mostrar / Amagar</button>
+<script>
+// Busca el paràgraf al DOM
+let missatge = document.getElementById("missatge");
+function toggle()
+{
+// Si el seu style.display és "none", posa'l a "block"
+if (missatge.style.display === "none") {
+missatge.style.display = "block";
+// Si no, posa'l a "none"
+} else {
+missatge.style.display = "none";
+}
+}
+</script>
+</body>
+</html>

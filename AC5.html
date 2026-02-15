@@ -1,0 +1,32 @@
+<html>
+<head></head>
+<body>
+<p id="contador">0</p>
+<button onclick="sumar()">+1</button>
+<button onclick="reset()">Reset</button>
+
+<script>
+// Crea una variable "valor" que comenci a 0
+let valor = 0;
+
+// Busca el paràgraf del contador al DOM
+let contador = document.getElementById("contador");
+
+function sumar()
+{
+// Incrementa valor
+valor++;
+// Actualitza el text del paràgraf
+contador.textContent = valor;
+}
+
+function reset()
+{
+// Torna a 0
+valor = 0;
+// Actualitza el text del paràgraf
+contador.textContent = valor;
+}
+</script>
+</body>
+</html>

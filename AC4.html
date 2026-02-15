@@ -1,0 +1,25 @@
+<html>
+<head></head>
+<body>
+<input id="num1">
+<input id="num2">
+<button onclick="resta()">Resta</button>
+<p id="resultat">Resultat</p>
+<script>
+// Declarar les variables necessàries amb let i buscar al DOM els elements que farem servir
+let num1 = document.getElementById("num1");
+let num2 = document.getElementById("num2");
+let resultat = document.getElementById("resultat");
+function resta()
+{
+// Agafa el valor dels inputs (num1 i num2)
+let num1Value = Number(num1.value);
+let num2Value = Number(num2.value);
+// Fes la resta (num1 - num2)
+let resta = num1Value - num2Value;
+// Mostra el resultat dins del <p id="resultat">
+resultat.textContent = "El resultat de la resta és: " + resta;
+}
+</script>
+</body>
+</html>

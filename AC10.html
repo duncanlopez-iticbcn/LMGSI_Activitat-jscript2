@@ -1,0 +1,42 @@
+<html>
+<head>
+<style>
+/* Classes CSS */
+.destacat {
+background-color: yellow;
+font-weight: bold;
+}
+.amagat {
+display: none;
+}
+.vermell {
+color: red;
+}
+</style>
+</head>
+<body>
+<p id="text">Aquest text canviarà amb classList</p>
+<button onclick="toggleDestacat()">Destacat</button>
+<button onclick="toggleVermell()">Vermell</button>
+<button onclick="toggleAmagat()">Mostrar / Amagar</button>
+<script>
+// Busca el paràgraf al DOM
+let text = document.getElementById("text");
+function toggleDestacat()
+{
+// Afegeix o treu la classe "destacat" amb classList.toggle
+text.classList.toggle("destacat");
+}
+function toggleVermell()
+{
+// Afegeix o treu la classe "vermell" amb classList.toggle
+text.classList.toggle("vermell");
+}
+function toggleAmagat()
+{
+// Afegeix o treu la classe "amagat" amb classList.toggle
+text.classList.toggle("amagat");
+}
+</script>
+</body>
+</html>

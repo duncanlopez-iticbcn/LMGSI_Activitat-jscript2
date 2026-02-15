@@ -1,0 +1,20 @@
+<html>
+<head></head>
+<body>
+<input id="input">
+<button onclick="converteix()">Convertir a majúscules</button>
+<p id="resultat">Resultat</p>
+<script>
+// Declarar la variable necessària amb let i buscar al DOM el paràgraf que modificarem
+let input = document.getElementById("input");
+let resultat = document.getElementById("resultat");
+function converteix()
+{
+// Posar el contingut de l'input en majúscules
+let texto = input.value.toUpperCase();
+// Mostrar el resultat
+resultat.textContent = "El resultat és: " + texto;
+}
+</script>
+</body>
+</html>

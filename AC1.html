@@ -1,0 +1,16 @@
+<html>
+    <head></head>
+    <body>
+        <p id="parragraf">hola</p>
+        <script>           
+            // Declarar variables necesaries amb let i buscar al DOM el parragraf que modificarem
+            let p = document.getElementById("parragraf");
+            
+            document.addEventListener("keydown", function(event) {
+                if (event.key === "p") {
+                    p.textContent = "Adeu";
+                }
+            });
+        </script>
+    </body>
+</html>

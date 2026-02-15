@@ -1,0 +1,25 @@
+<html>
+<head></head>
+<body>
+<input id="num1">
+<input id="num2">
+<button onclick="suma()">Suma</button>
+<p id="resultat">Resultat</p>
+<script>
+// Declarar les variables necessaries amb let i buscar al DOM el paragraf que modificarem
+let num1 = document.getElementById("num1");
+let num2 = document.getElementById("num2");
+let resultat = document.getElementById("resultat");
+function suma()
+{
+// Convertir els valors dels inputs a números
+let num1Value = Number(num1.value);
+let num2Value = Number(num2.value);
+// Fer la suma
+let suma = num1Value + num2Value;
+// Mostrar el resultat
+resultat.textContent = "El resultat de la suma es: " + suma;
+}
+</script>
+</body>
+</html>
